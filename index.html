@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tienda de Ropa - Hoodies & Hoodies</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav class="navbar">
+    <div class="logo">👕 H & H</div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#carrito">Carrito</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="search">
+      <input id="search-input" placeholder="Buscar producto..." aria-label="Buscar producto"/>
+    </div>
+  </nav>
+
+  <header id="inicio">
+    <h1>Hoodies &amp; Hoodies</h1>
+    <p>Bienvenido a la tienda de ejemplo. Explora nuestro catálogo y prueba el carrito.</p>
+  </header>
+
+  <main>
+    <h2 id="catalogo">Catálogo</h2>
+    <div id="product-list" class="product-list"></div>
+  </main>
+
+  <!-- Carrito -->
+  <section id="carrito">
+    <h2>🛒 Carrito</h2>
+    <ul id="cart-list"></ul>
+    <p id="cart-total">Total: $0</p>
+    <button id="checkout-btn">Realizar compra (simulado)</button>
+  </section>
+
+  <!-- Contacto -->
+  <footer id="contacto">
+    <p>📧 Contacto: s.wal123@gmail.com</p>
+    <p>© 2025 Tienda de Ropa · Hoodies &amp; Hoodies</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

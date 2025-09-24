@@ -1,0 +1,4 @@
+# Node not required - static project
+/node_modules
+.DS_Store
+*.log
